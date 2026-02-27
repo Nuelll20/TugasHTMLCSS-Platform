@@ -1,95 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <title>Portofolio Sederhana</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <!--Header-->
     <header>
-        <h1>Portofolio Saya</h1>
+      <div class="container nav-container">
+        <h1 class="logo">Portofolio Saya</h1>
         <nav>
-            <a href="#about">Tentang</a>
-            <a href="#project">Project</a>
-            <a href="contact">Kontak</a>
+          <ul>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="contact">Kontak</a></li>
+          </ul>
         </nav>
+      </div>
     </header>
 
     <!--HERO-->
     <section class="hero">
-        <h2>Halo perkenalkan nama saya <b>Nuel</b></h2>
-        <p align="center">Mahasiswa yang sedang belajar <i>Web Developer</i></p>
-        <p align="right"><u>Fokus pada HTML, CSS, dan Git</u></p>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h2>Halo, saya <span>Nuel</span></h2>
+          <p>Mahasiswa yang sedang belajar Web Developer</p>
+          <a href="project" class="btn">Lihat Project</a>
+        </div>
+        <div class="hero-image">
+          <img src="profile.jpg" alt="Foto Profile" />
+        </div>
+      </div>
     </section>
 
     <!--ABOUT-->
-    <section id="about" class="card">
-        <h2>Tentang Saya</h2>
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
         <p>
-            Saya tertarik menjadi seorang <b>FrontEnd Developer</b>. Saya senang
-            membuat tampilan sebuah website menjadi interaktif dan menarik.
+          Saya tertarik menjadi seorang <b>FrontEnd Developer</b>. Saya senang
+          membuat tampilan sebuah website menjadi interaktif dan menarik.
         </p>
-        <h3>Skill saya: </h3>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Git & GitHub</li>
-        </ul>
+        <div class="skills">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Git</span>
+          <span>GitHub</span>
+        </div>
+      </div>
     </section>
 
     <!--PROJECT GRID-->
-    <section id="project">
-        <h2>Project Saya</h2>
-        <div class="container">
-            <div class="card">
-                <h3>Website Tugas Platform</h3>
-                <img src="https://via.placeholder.com/250" alt="project1">
-                <p>Website Sederhana menggunakan HTML dan CSS.</p>
-            </div>
-
-            <div class="card">
-                <h3>Landing page</h3>
-                <img src="https://via.placeholder.com/250" alt="project2">
-                <p>Menggunakan flexbox dan grid layout.</p>
-            </div>
-            
-            <div class="card">
-                <h3>Mini Dashboard</h3>
-                <img src="https://via.placeholder.com/250" alt="project3">
-                <p>Belajar membuat layout responsive.</p>
-            </div>
+    <section id="project" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Project Saya</h2>
+        <div class="project-grid">
+          <div class="card">
+            <h3>Website Tugas Platform</h3>
+            <p>Website sederhana menggunakan HTML dan CSS</p>
+          </div>
+          <div class="card">
+            <h3>Landing Page</h3>
+            <p>Menggunakan Flexbox dan Grid layout</p>
+          </div>
+          <div class="card">
+            <h3>Mini Dashboard</h3>
+            <p>Belajar membuat layout responsive</p>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!--TABLE-->
-    <section class="card">
-        <h2>Pengalaman Belajar</h2>
-        <table border="1">
+    <!--Pengalaman-->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Pengalaman Belajar</h2>
+        <table>
+          <thead>
             <tr>
-                <th>Tahun</th>
-                <th>Kegiatan</th>
+              <th>Tahun</th>
+              <th>Kegiatan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025</td>
+              <td>Belajar HTML dan CSS</td>
             </tr>
             <tr>
-                <td>2025</td>
-                <td>Belajar HTML dan CSS</td>
+              <td>2026</td>
+              <td>Membuat Project Portofolio</td>
             </tr>
-            <tr>
-                <td>2026</td>
-                <td>Membuat Project Portofolio</td>
-            </tr>
+          </tbody>
         </table>
+      </div>
     </section>
 
     <!--CONTACT-->
-    <section id="contact" class="card">
-        <h2>Kontak</h2>
-        <p>Email: <a href="#">michaelangelo2211@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com" target="_blank">https://github.com/Nuelll20</a></p>
+    <section id="contact" class="section bg-light">
+      <div class="container">
+        <h2 class="section-title">Kontak</h2>
+        <p>
+          Email:
+          <a href="michaelangelopji20@gmail.com">michaelangelo2211@gmail.com</a>
+        </p>
+        <p>
+          GitHub:<a href="https://github.com" target="_blank"
+            >https://github.com/Nuelll20</a
+          >
+        </p>
+      </div>
     </section>
 
     <footer>
-        <p>© 2026 Portofolio Nuel</p>
+      <p>© 2026 Portofolio Nuel</p>
     </footer>
-</body>
+  </body>
 </html>
