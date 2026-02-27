@@ -7,103 +7,182 @@
 
 /* BODY */
 body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(to right, #667eea, #764ba2);
-    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f4f6f9;
+    color: #333;
+}
+/*Container*/
+.container{
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
 }
 
 /* HEADER (FLEXBOX) */
 header {
+    background: white;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px rgba(0, 0, 0, 0.5);
+    z-index: 100;
+}
+
+.nav-container{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: white;
-    padding: 15px 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-    margin-bottom: 20px;
+    padding: 15px 0;
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
 }
 
 /* NAVIGATION */
 nav a {
     text-decoration: none;
-    margin-left: 15px;
-    color: black;
+    color: #333;
+    font-weight: 500;
     transition: 0.3s;
 }
 
 /* HOVER + TRANSFORM */
 nav a:hover {
-    color: #764ba2;
-    transform: scale(1.1);
+    color: #6c63ff;
 }
 
 /* HERO */
 .hero {
-    text-align: center;
+    background: linear-gradient(135deg, #6c63ff, #5a54e6);
     color: white;
-    margin-bottom: 30px;
+    padding: 70px 0;
 }
 
-/* CARD */
-.card {
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    margin-bottom: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+.hero-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text h2{
+    font-size: 32px;
+}
+
+.hero-text span{
+    color: #ffd369;
+}
+
+.hero-text p{
+    margin: 15px 0;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ffd369;
+    color: #333;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
     transition: 0.3s;
 }
 
-/* HOVER CARD */
-.card:hover {
-    transform: translateY(-10px);
+.btn-hover{
+    transform: translateY(-3px);
 }
 
-/* GRID */
-.container {
+/*Profile*/
+.hero-image img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/*Section*/
+.section{
+    padding: 60px 0;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+
+/*Skill*/
+.skills{
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skills span{
+    background: #6c63ff;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/*Project*/
+.bg-light{
+    background: #ffffff;
+}
+
+.project-grid{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
 }
 
-/* IMAGE */
-.card img {
-    width: 100%;
-    border-radius: 10px;
-    margin: 10px 0;
+.card{
+    background: #f9f9f9;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px rgba(0, 0, 0, 0.5);
+    transition: 0.3s;
 }
 
-/* TABLE */
-table {
+.card:hover{
+    transform: translateY(-8px);
+}
+
+/*Table*/
+table{
     width: 100%;
     border-collapse: collapse;
-    margin-top: 10px;
-}
-
-th, td {
-    padding: 10px;
-    text-align: center;
-}
-
-/* FOOTER */
-footer {
-    text-align: center;
-    color: white;
     margin-top: 20px;
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
-    .container {
-        grid-template-columns: 1fr;
-    }
+th,td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
 
-    header {
-        flex-direction: column;
-    }
+th{
+    background: #6c63ff;
+    color: white;
+}
 
-    nav {
-        margin-top: 10px;
-    }
+/*Footer*/
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #6c63ff;
+    color: white;
+    margin-top: 30px;
 }
